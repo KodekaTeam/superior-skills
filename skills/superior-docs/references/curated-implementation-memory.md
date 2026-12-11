@@ -36,6 +36,14 @@ Exclude:
 
 Paraphrase instead of quoting by default. Preserve exact wording only when it defines a contract, legal requirement, user-facing term, or acceptance criterion whose wording matters.
 
+Treat the user's requests, corrections, and useful agent responses as evidence to curate, not as facts automatically accepted by the project. Extract the final accepted goal, concrete examples, business constraints, and decisions that help future work. A suggestion or confident agent response becomes an accepted decision only when supported by the user's acceptance or an authoritative project source; verify implemented behavior against the relevant code and tests. Mark accepted but unimplemented work, unresolved ambiguity, and unverified claims explicitly. Omit raw prompts and transcripts even when the exchange was useful.
+
+When a feature has meaningful business logic, document the actor, trigger, inputs, decision conditions, state transitions, effects, and relevant exceptions as supported by evidence. Reference owning code, tests, and domain documentation using verified project-root-relative paths in inline code, so a maintainer can check or update the rules without document-relative Markdown links. A current-state guide owns a durable feature contract when needed; the timeline records the specific historical outcome without duplicating the whole guide.
+
+Connect these owners when they exist: the feature guide references the relevant timeline record and owning code; the timeline record references the current guide and changed implementation. Use verified project-root-relative paths in inline code for each project file. Do not create a guide solely to make the references bidirectional. If a feature moves, update current-state pointers and preserve historical context.
+
+An optional conversation reference may be included only when a real, stable URL exists, its sharing and access are permitted, and it contains no inappropriate sensitive information. The record must remain understandable without that URL. Never fabricate a URL or archive raw prompts and transcripts.
+
 ## Choose what becomes durable
 
 Add curated sections to a timeline record when they explain a verified material outcome. Useful optional sections are:
@@ -55,7 +63,7 @@ Create or update an implementation guide only when at least one durable current-
 - several timeline entries would otherwise need to repeat the same current contract;
 - incorrect maintenance would create meaningful security, data, availability, or user-facing risk.
 
-A guide should normally contain purpose and scope, current flow and owners, invariants, extension points, verification, known limitations, and links to relevant decisions and timeline records. Do not create a guide for a one-line fix or a feature whose behavior is already obvious from maintained code and tests.
+A guide should normally contain purpose and scope, current flow and owners, invariants, extension points, verification, known limitations, and references to relevant decisions and timeline records. Do not create a guide for a one-line fix or a feature whose behavior is already obvious from maintained code and tests.
 
 ## Keep memory current without rewriting history
 
@@ -75,4 +83,4 @@ A future maintainer or AI agent should be able to:
 3. read accepted or superseding decisions that constrain the task; and
 4. consult only the latest relevant timeline records when historical context is needed.
 
-Keep indexes descriptive and links bidirectional where useful. Do not require reading the entire timeline or replaying prior conversations to understand one feature.
+Keep indexes descriptive and project file references bidirectional where useful, using project-root-relative paths in inline code. Do not require reading the entire timeline or replaying prior conversations to understand one feature.

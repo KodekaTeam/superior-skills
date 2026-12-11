@@ -49,7 +49,7 @@ At the end of substantial work, capture:
 - verification performed and exact results;
 - known limitations and unresolved risks;
 - safe next actions and prerequisites;
-- links to current code, decisions, guides, and related history.
+- project-root-relative paths to current code, decisions, guides, and related history, written in inline code.
 
 Write the snapshot into an existing timeline or history convention. Do not create a new handoff format for every task.
 

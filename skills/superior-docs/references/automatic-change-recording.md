@@ -66,13 +66,15 @@ docs/
         `-- YYYY-MM-DD-fix-user-detail-permissions.md
 ```
 
-When `docs/` does not exist, create only the minimum paths needed for the current change: `docs/README.md`, the timeline root index, one feature-domain directory with its index, and the change record. The larger tree above illustrates growth over time; do not create unrelated domain folders in advance. `docs/README.md` should explain the limited current scope and link to the timeline index. Do not generate empty architecture, decisions, guide, build, audit, roadmap, or research sections.
+When `docs/` does not exist, create only the minimum paths needed for the current change: `docs/README.md`, the timeline root index, one feature-domain directory with its index, and the change record. The larger tree above illustrates growth over time; do not create unrelated domain folders in advance. `docs/README.md` should explain the limited current scope and reference the timeline index by its project-root-relative path. Do not generate empty architecture, decisions, guide, build, audit, roadmap, or research sections.
 
 When `docs/` exists but `implementation-timeline/` does not, create the timeline directory and its `README.md`, then add it to `docs/README.md`. Create only the feature-domain directory required by the current change. If an equivalent authoritative history directory already exists, use it instead of creating a duplicate and make its role discoverable from the docs index.
 
 ## Choose a stable feature domain
 
 Place each record under the feature, bounded context, subsystem, or resource that owns the changed behavior. Prefer names already established by routes, packages, domain modules, database ownership, or project documentation.
+
+Group by the business capability or stable feature that owns the outcome, not just the type or location of the edited files. Use established product vocabulary and existing documentation ownership; for a technical project, a stable subsystem or capability can be the domain. If a change crosses layers, keep one record with the primary outcome and link related owners where useful.
 
 Use lowercase kebab-case directory names for portable paths:
 
@@ -91,11 +93,11 @@ Do not create competing aliases such as `auth/`, `authentication/`, and `identit
 For a change spanning several domains:
 
 1. place the record under the domain that owns the primary contract or outcome;
-2. link it from related domain indexes when that materially improves discovery;
+2. reference it from related domain indexes when that materially improves discovery;
 3. use `cross-cutting/` only when no domain clearly owns the change;
 4. never duplicate the same record into several folders.
 
-Keep one domain level by default. Add deeper nesting only when the repository already has stable subdomains and the additional level materially improves retrieval.
+Keep one domain level by default. Add a subfeature level when a real, stable capability and recurring records or a concrete navigation need make retrieval easier, for example `orders/checkout/` and `orders/returns/`. A single small change does not by itself justify a new directory. Index each introduced level using the project's existing navigation convention. Preserve established history and links; do not move older records solely to enforce this layout.
 
 ## Name records by specific outcome
 
@@ -149,9 +151,15 @@ Capture boundaries that prevent future work from accidentally expanding or rever
 
 State what is now observably different. Summarize the user's objective without copying the chat transcript.
 
+## Business behavior and flow
+
+When relevant, capture the accepted or verified actor, trigger, inputs, decision rules, state transitions, exceptions, and resulting effects. Explain the feature's purpose and why a non-obvious rule matters when evidence supports it. Separate accepted intent or unverified criteria from behavior established by the implementation and tests; mark conflicts and unknowns instead of inventing rules. Omit details that add no maintenance value to the change.
+
 ## Implementation
 
-Describe the important mechanism, ownership, contract, or data-flow change. Link to representative repository paths. Do not dump every edited file or restate the diff line by line.
+Describe the important mechanism, ownership, contract, or data-flow change. Reference representative repository paths. Do not dump every edited file or restate the diff line by line.
+
+Provide evidence pointers that help a maintainer find the owning code or configuration: verified project-root-relative paths written as inline code, for example `src/middleware/auth.ts`, and, where useful, symbol names, routes, tests, or migration identifiers. Do not use a Markdown link whose target is a document-relative file path such as `../../../src/middleware/auth.ts`. State the repository root convention; these paths remain independent of the documentation file's location but must be updated if the referenced project file itself moves. For a material move, record verified old and new paths and any compatibility impact. A commit, PR, or permalink is optional and must actually exist and be relevant; if work is uncommitted, do not invent or predict a commit. Use line numbers only when helpful and identify the revision when possible. Preserve historical pointers when a file later moves, and record a verified successor where needed.
 
 ## Decisions and tradeoffs
 
@@ -173,7 +181,7 @@ Record non-obvious invariants, affected consumers, safe extension points, and ch
 
 ## Related documentation
 
-Link affected architecture, decision, guide, build, release, audit, or API documents when they exist.
+Reference affected architecture, decision, guide, build, release, audit, or API documents by their project-root-relative paths when they exist.
 
 These sections are conditional, not a mandatory template. Read [curated-implementation-memory.md](curated-implementation-memory.md) when the task contains durable intent, criteria, or maintenance knowledge worth preserving.
 
@@ -182,10 +190,10 @@ Do not include raw prompts, chat transcripts, hidden reasoning, access tokens, s
 ## Maintain the indexes
 
 - Add the record to its feature-domain `README.md`, normally newest first.
-- Add or update the feature-domain link and a concise recent-change entry in `docs/implementation-timeline/README.md`.
-- Ensure `docs/README.md` links to the timeline index.
+- Add or update the feature-domain path and a concise recent-change entry in `docs/implementation-timeline/README.md`.
+- Ensure `docs/README.md` references the timeline index by its project-root-relative path.
 - Use a concise link label that describes the delivered outcome.
-- Re-open the root docs index, timeline index, and domain index, then follow the new relative links before delivery.
+- Re-open the root docs index, timeline index, and domain index, then verify the referenced paths from the repository root before delivery.
 
 Do not rewrite older records merely to apply a new template. Correct them only when they contain a factual error or broken link.
 
@@ -200,9 +208,9 @@ The timeline record is the default historical artifact. Add or update other coll
 - `audit/`: dated findings and evidence, kept separate from implemented remediation;
 - `roadmap/`: accepted future work, never presented as shipped behavior.
 
-Link related documents instead of duplicating their full content in the timeline entry.
+Reference related documents by their project-root-relative paths instead of duplicating their full content in the timeline entry.
 
-A separate verification report is appropriate when the user requests one, the project already maintains one, or the investigation has substantial independent value, such as a scoped security audit, incident investigation, or multi-scenario performance study. Use the project's existing location and conventions; summarize relevant results and link the report from the implementation record. Do not create a separate report or folder for routine checks alone.
+A separate verification report is appropriate when the user requests one, the project already maintains one, or the investigation has substantial independent value, such as a scoped security audit, incident investigation, or multi-scenario performance study. Use the project's existing location and conventions; summarize relevant results and reference the report's project-root-relative path from the implementation record. Do not create a separate report or folder for routine checks alone.
 
 The timeline remains the historical record. When a change alters how a maintained feature works now, update or create one stable implementation guide only if the current contract, flow, invariants, or safe modification procedure would help future work. Do not create a guide merely because a timeline record exists.
 

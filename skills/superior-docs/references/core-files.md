@@ -41,7 +41,7 @@ Include:
 - cross-cutting concerns such as authorization, errors, jobs, caching, or observability;
 - diagrams only when they clarify relationships better than prose.
 
-Link to exact owners and representative paths. Avoid exhaustive trees, undocumented intent, and diagrams that cannot be reconciled with code.
+Reference exact owners and representative project-root-relative paths in inline code. Avoid exhaustive trees, undocumented intent, and diagrams that cannot be reconciled with code.
 
 ## `DECISIONS.md`
 

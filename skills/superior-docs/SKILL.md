@@ -24,7 +24,7 @@ After verified material changes to code, configuration, schema, API behavior, se
 
 Read [references/automatic-change-recording.md](references/automatic-change-recording.md) whenever another implementation skill completes material work. It defines the default path, minimum bootstrap, entry schema, opt-out behavior, and exclusions.
 
-Read [references/curated-implementation-memory.md](references/curated-implementation-memory.md) when user requirements, acceptance criteria, implementation decisions, or maintenance constraints should remain useful across sessions. Curate the accepted outcome and verified execution; never store raw prompts, chat transcripts, or hidden reasoning as project memory.
+Read [references/curated-implementation-memory.md](references/curated-implementation-memory.md) when user requirements, business rules, acceptance criteria, implementation decisions, or maintenance constraints should remain useful across sessions. Curate accepted intent and verified execution from relevant user and agent exchanges; never store raw prompts, chat transcripts, or hidden reasoning as project memory.
 
 Do not wait for a separate documentation request and do not ask for routine permission. Treat an explicit opt-out such as “skip docs,” “do not document this,” or an equivalent project instruction as authoritative. An opt-out for one task is not a permanent preference unless the user says so.
 
@@ -56,7 +56,8 @@ Do not create empty directories, placeholder guides, or one file per imagined su
 
 - Put one durable subject in each document and give it a stable path.
 - Start each document with purpose, scope, and last verified revision or date.
-- Link to authoritative code, configuration, commands, decisions, and related docs.
+- Reference authoritative code, configuration, and repository documents using verified project-root-relative paths in inline code, for example `src/middleware/auth.ts`; do not wrap project file paths in relative Markdown links. Refer to verified commands and relevant external sources where useful.
+- Explain material business rules and their owning implementation when evidence supports them; distinguish accepted intent from verified behavior and unresolved gaps.
 - Record ownership and boundaries, not exhaustive file inventories that immediately go stale.
 - Use exact commands only after verifying them in repository sources or by safe execution.
 - Separate current state from history and future work.
@@ -87,7 +88,7 @@ Recording and synchronization are related but distinct. A material implementatio
 
 ## Verify
 
-- Re-open every changed document and follow its relative links.
+- Re-open every changed document, verify project paths against the repository root, and check any applicable external links.
 - Confirm commands, paths, names, versions, and ownership against current sources.
 - Check that the root index reaches every maintained document and does not point to placeholders.
 - Review the diff for secrets, credentials, private infrastructure details, personal data, or copied logs.
