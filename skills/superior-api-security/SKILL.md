@@ -29,6 +29,8 @@ For an audit or review, keep the work read-only unless the user also requests ch
 
 Read [references/api-security-controls.md](references/api-security-controls.md) for authentication, object/function/property authorization, input and output boundaries, resource consumption, sensitive business flows, SSRF, browser-facing controls, errors, secrets, inventory, and third-party API consumption.
 
+When credentials or environment configuration cross a frontend build or runtime boundary, use its public-configuration and secrets guidance to distinguish intended client-visible values from server-only secrets and verify the actual exposure paths.
+
 Use the linked OWASP guidance as a risk baseline, not proof of compliance. When a specific standard or assurance level is requested, identify its version and applicable requirements, and map each claim to evidence or an explicit verification gap. Check current advisories for relevant components when a known vulnerability or version-specific risk is in scope; do not send private project details to an external service without authorization.
 
 Prioritize controls that prevent a caller from:

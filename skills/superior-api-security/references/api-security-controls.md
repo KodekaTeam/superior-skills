@@ -13,6 +13,14 @@ Use this reference to select controls for the API's actual threat model. It is o
 
 Authentication proves who or what is calling. It does not prove that the caller may access this object, property, action, or workflow state.
 
+## Public configuration and server secrets
+
+Classify each relevant value by its intended audience, privileges, and owner: client-visible configuration or a secret restricted to a trusted server or secret manager. An `.env` file is a configuration source, not a confidentiality boundary. A browser-visible API identifier or key may be intentional when its provider supports public use; treat it as public, apply appropriate provider restrictions and quotas where available, and do not rely on its secrecy or client-side restrictions for server authorization. Keep privileged service, signing, database, and other secret credentials server-side.
+
+Inspect the actual framework version and build configuration for public prefixes, explicit injection or replacement, server/client module boundaries, static rendering, and runtime serialization. For example, Vite normally exposes `VITE_` variables, and Next.js can inline `NEXT_PUBLIC_` values; configuration can expose values by other paths. Consult the relevant [Vite](https://vite.dev/guide/env-and-mode.html) or [Next.js](https://nextjs.org/docs/app/guides/environment-variables) documentation rather than treating a prefix as the only possible leak. Never pass a server secret through HTML, serialized page data, responses, source maps, logs, or client-accessible assets.
+
+Use the project's approved secret storage and repository conventions. Keep real credentials out of tracked files, build artifacts, and examples; use non-secret placeholders in a sample environment file when needed. If exposure is confirmed or suspected, report the affected boundary without revealing the value and follow the project's incident and credential-rotation process; do not assume deleting a file or changing `.gitignore` revokes a leaked credential.
+
 ## Authorization at three levels
 
 ### Object level

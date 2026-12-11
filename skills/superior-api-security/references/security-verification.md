@@ -28,6 +28,12 @@ Test the effective operation-level security requirement, not merely the presence
 - Verify session termination or revocation behavior where immediate invalidation is part of the contract.
 - Confirm credentials and token contents do not appear in logs, traces, metrics labels, or error bodies.
 
+## Client configuration and secret exposure
+
+- When the task involves frontend configuration or credentials, inspect the relevant framework and bundler settings, client imports, server rendering and serialized responses for unintended exposure. Check tracked configuration and sample environment files without printing secret values.
+- When a safe build is available, use a synthetic sentinel in an isolated test environment and inspect the client-delivered output, including relevant HTML, JavaScript, runtime configuration, and source maps. Confirm intended public configuration still works and server-only sentinel values are absent. Do not use real secrets as test fixtures or print sensitive matches in logs.
+- A missing match does not prove all secrets or deployment paths are safe. Record the artifact and environment checked, any unavailable paths, and any exposure found without disclosing credentials.
+
 ## Authorization tests
 
 - Exercise every read and write with another subject's and another tenant's identifiers.
