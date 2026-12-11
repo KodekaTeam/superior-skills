@@ -21,6 +21,8 @@ Before changing code, identify:
 
 Trace the effective request path. Do not assume a gateway, framework default, or client-side check enforces the requirement until configuration and behavior prove it.
 
+When authorization relies on database row-level security (RLS), verify that the effective database identity and role actually enforce the intended policy, including privileged or alternate access paths. Test permitted and cross-tenant access through the real boundary; a policy definition alone is not evidence of enforcement. Use `superior-database` for detailed RLS work when available. Do not require RLS where another appropriate isolation boundary is used.
+
 For an audit or review, keep the work read-only unless the user also requests changes. Trace sensitive data from its source through authorization, serialization, caching, telemetry, and integrations to its recipients; investigate only paths relevant to the requested scope. Distinguish confirmed exposure from a plausible but unverified risk.
 
 ## Select controls from risk

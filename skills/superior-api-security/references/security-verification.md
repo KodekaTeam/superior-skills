@@ -37,6 +37,7 @@ Test the effective operation-level security requirement, not merely the presence
 - Inspect raw response bodies and headers for sensitive data, not just rendered UI. Compare authorized, lower-privilege, and cross-tenant callers using synthetic records, including list, export, error, and cached responses where applicable.
 - Test privileged operations using a valid lower-privilege token, not only an unauthenticated request.
 - Repeat checks after role, membership, ownership, or resource state changes.
+- When RLS enforces isolation, test the actual request-to-database path with representative application roles and trusted identity context; verify authorized access and cross-tenant denial for reads and writes. Check separately for privileged paths that can bypass policy and report any unverified boundary.
 
 ## Input and resource tests
 

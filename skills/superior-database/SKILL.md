@@ -1,6 +1,6 @@
 ---
 name: superior-database
-description: Design, implement, review, or repair database schemas, queries, indexes, transactions, migrations, and backfills with explicit integrity and rollout constraints. Use when the datastore behavior or data lifecycle is a primary part of the task. Do not use for routine persistence calls whose schema and consistency contracts are unchanged.
+description: Design, implement, review, or repair database schemas, queries, row-level security, indexes, transactions, migrations, and backfills with explicit integrity and rollout constraints. Use when datastore behavior, row-level policies, or the data lifecycle is a primary part of the task. Do not use for routine persistence calls whose schema and consistency contracts are unchanged.
 ---
 
 # Superior Database
@@ -32,6 +32,8 @@ Read [references/schema-query-and-index-design.md](references/schema-query-and-i
 - Bound result sets and write batches; avoid hidden full scans, unbounded fan-out, and per-row queries.
 
 Do not denormalize, partition, shard, or introduce a cache without demonstrated workload pressure and a clear consistency owner.
+
+Read [references/row-level-security.md](references/row-level-security.md) when implementing, changing, or reviewing database row-level security or tenant isolation that relies on it. Verify the actual engine, policy, effective role, identity propagation, and access paths; do not require RLS in projects that use a different appropriate isolation boundary.
 
 ## Preserve transactional truth
 
