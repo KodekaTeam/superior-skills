@@ -1,6 +1,6 @@
 ---
 name: superior-performance
-description: Investigate, optimize, or review software performance using representative measurements, profiles, budgets, and regression evidence. Use when latency, throughput, resource use, loading, rendering, bundle cost, or scalability is a primary concern. Do not use for speculative micro-optimization without a symptom, target, or demonstrated bottleneck.
+description: Investigate, optimize, or review software performance using representative measurements, profiles, budgets, load tests, and regression evidence. Use when latency, throughput, resource use, loading, rendering, bundle cost, load testing, or scalability is a primary concern. Do not use for speculative micro-optimization without a symptom, target, or demonstrated bottleneck.
 ---
 
 # Superior Performance
@@ -23,6 +23,8 @@ Do not convert an unverified impression such as “slow” into a universal targ
 ## Measure before changing
 
 Read [references/measurement-profiling-and-benchmarks.md](references/measurement-profiling-and-benchmarks.md) when establishing a baseline, selecting profiling tools, constructing a benchmark, or comparing alternatives.
+
+Read [references/load-testing.md](references/load-testing.md) when capacity, performance under concurrent or changing traffic, or a load test is explicitly in scope. Select a representative workload and safe environment; do not treat load testing as mandatory for ordinary changes.
 
 - Reproduce the representative workload before editing when practical.
 - Warm up runtimes and caches intentionally; report cold and warm results separately when both matter.
