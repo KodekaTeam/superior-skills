@@ -74,7 +74,8 @@ Report the revision and artifact evaluated, commands or jobs run, target environ
 - Use `superior-testing` when pipeline or release verification requires substantial test strategy or fixture design.
 - Use `superior-database` for migration mechanics, data compatibility, backfills, and schema recovery.
 - Use `superior-reliability` when availability objectives, degradation, failover, or operational recovery govern the rollout.
-- Use `superior-api-security` for credential boundaries, supply-chain trust, public exposure, or security gates.
+- Own pipeline permissions, dependency provenance, artifact integrity and release gates here. Compare effective production settings with the intended exposure, debug mode, service identity and secret scope. Verify the promoted artifact under the target configuration without printing secrets.
+- Use `superior-security` for risk across build and application boundaries and `superior-api-security` for deployed REST controls.
 - Use `superior-performance` when release criteria require representative capacity or latency evidence.
 - Use `superior-docs` for durable build, release, deployment, rollback, or operator procedures.
 

@@ -21,6 +21,8 @@ Before changing a schema, query, or migration, determine:
 
 Inspect effective production constraints only through authorized, non-sensitive evidence. Do not assume local fixtures represent production volume, skew, nullability, or legacy states.
 
+For sensitive fields, trace readers, exports, replicas and deletion procedures. Verify least privilege and retention against the accepted policy. Use `superior-security` for copies across services.
+
 ## Design schema and queries together
 
 Read [references/schema-query-and-index-design.md](references/schema-query-and-index-design.md) when adding or changing tables, collections, fields, relationships, indexes, query shapes, pagination, or retention behavior.

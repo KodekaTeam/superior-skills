@@ -16,6 +16,7 @@ Gabungkan skills berdasarkan concern yang benar-benar ada, bukan berdasarkan jum
 | Pekerjaan performa atau capacity terukur | `superior-performance` | Skill database, UI, atau logic hanya ketika kontrak miliknya juga berubah |
 | Pekerjaan pipeline, release, atau deployment | `superior-delivery` | `superior-database` untuk migration; `superior-reliability` untuk objective availability atau recovery |
 | Resilience atau recovery operasional | `superior-reliability` | `superior-debugging` untuk penyebab belum diketahui; `superior-performance` untuk evidence capacity; `superior-delivery` untuk eksekusi rollout |
+| Pemodelan ancaman aplikasi, pemrosesan file dan perlindungan data sensitif | `superior-security` | Gunakan `superior-docs` untuk mencatat kebutuhan yang disepakati |
 | REST API sensitif keamanan | `superior-api-security` | `superior-logic` untuk invariant domain, transaksi, atau idempotency |
 | Perbaikan layout mobile | `superior-responsive` | `superior-accessibility` untuk keyboard/touch/focus |
 | Penyederhanaan implementasi | `superior-lean` | `superior-logic` bila behavior ikut dianalisis |

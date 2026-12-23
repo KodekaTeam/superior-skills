@@ -33,7 +33,7 @@ Use the engine's plan inspection tools with representative parameter values and 
 
 ## Preserve query correctness
 
-- Parameterize untrusted values; never interpolate them into query text.
+- Parameterize untrusted values; never interpolate them into query text. Map selectable identifiers and sort directions to fixed application-owned expressions. Reject unsupported choices and verify tenant scope across every allowed ordering.
 - Select explicit fields when schema drift or sensitive columns could affect consumers.
 - Handle nulls, three-valued logic, collation, case sensitivity, and timezone conversion intentionally.
 - Avoid read-modify-write sequences when one conditional statement or atomic operation can enforce the invariant.

@@ -7,6 +7,8 @@ description: Implement, harden, or review defensive security controls for REST A
 
 Protect the API at the server-side trust boundary while preserving its documented contract. Base controls on the actual actors, resources, business impact, deployment topology, and existing security architecture; do not add security middleware by checklist alone.
 
+For a wider application threat model or upload lifecycle spanning workers and storage, use `superior-security` when available. Keep request authorization, limits and response verification here.
+
 ## Establish the security contract
 
 Before changing code, identify:

@@ -88,6 +88,7 @@ Plugin skills are namespaced in Claude Code, for example:
 
 ```text
 /superior-skills:superior-ui
+/superior-skills:superior-security
 /superior-skills:superior-api-security
 /superior-skills:superior-docs
 ```

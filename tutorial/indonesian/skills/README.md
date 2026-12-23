@@ -5,6 +5,7 @@ Indeks ini mencakup seluruh skill kanonis di `skills/`. Pilih skill yang paling 
 | Skill | Gunakan untuk | Panduan |
 | --- | --- | --- |
 | `superior-accessibility` | Semantik, keyboard, fokus, kontras, status, dan zoom | [Buka](superior-accessibility/README.md) |
+| `superior-security` | Pemodelan ancaman aplikasi, pemrosesan file dan perlindungan data sensitif | [Buka](superior-security/README.md) |
 | `superior-api-security` | Hardening REST API, boundary otorisasi, rate limiting, abuse control, dan verifikasi keamanan | [Buka](superior-api-security/README.md) |
 | `superior-code-review` | Review berbasis evidence untuk diff, commit, branch, pull request, dan working tree | [Buka](superior-code-review/README.md) |
 | `superior-comments` | Audit atau perapian komentar tanpa mengubah perilaku kode | [Buka](superior-comments/README.md) |

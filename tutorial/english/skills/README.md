@@ -5,6 +5,7 @@ This index covers every canonical skill available in `skills/`. Select the skill
 | Skill | Use it for | Guide |
 | --- | --- | --- |
 | `superior-accessibility` | Semantics, keyboard use, focus, contrast, status, and zoom | [Open](superior-accessibility/README.md) |
+| `superior-security` | Application threat models, file processing and sensitive data | [Open](superior-security/README.md) |
 | `superior-api-security` | REST API hardening, authorization boundaries, rate limiting, abuse controls, and security verification | [Open](superior-api-security/README.md) |
 | `superior-code-review` | Evidence-backed review of diffs, commits, branches, pull requests, and working trees | [Open](superior-code-review/README.md) |
 | `superior-comments` | Auditing or refining comments without changing code behavior | [Open](superior-comments/README.md) |

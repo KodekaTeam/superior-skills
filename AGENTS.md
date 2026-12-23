@@ -49,6 +49,7 @@ The portable plugin discovers its skills under the canonical root `skills/` dire
 - Measure, profile, optimize, or review software performance and capacity: `superior-performance`
 - Design or change CI/CD, release artifacts, environment promotion, rollout, or rollback: `superior-delivery`
 - Improve service objectives, resilience, graceful degradation, recovery, or operational readiness: `superior-reliability`
+- Model application threats, security requirements, file processing, or sensitive data across trust boundaries: `superior-security`
 - Harden or review REST API security, rate limiting, authorization boundaries, abuse controls, or SSRF defenses: `superior-api-security`
 - Reduce over-engineering in a coding change: `superior-lean`
 - Create, reconstruct, or synchronize durable project documentation: `superior-docs`
