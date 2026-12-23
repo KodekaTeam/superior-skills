@@ -18,6 +18,8 @@ The root index and three core files form the stable session entrypoint. `structu
 
 ## Add-on collections
 
+Reuse existing requirement and design records. For requested planning documents without a local convention, use `docs/requirements/<feature>.md` for product scope and `docs/technical-specifications/<feature>.md` for design. Keep a small proposal together. Index what exists and preserve draft status.
+
 Add only the collections supported by the project:
 
 ```text

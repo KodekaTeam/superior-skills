@@ -44,3 +44,9 @@ Gunakan secara otomatis setelah `superior-ui`, `superior-logic`, atau skill lain
 ## Hasil yang perlu diperiksa
 
 Dokumentasi harus dapat ditelusuri ke bukti, mudah dinavigasi dari indeks, dan jujur mengenai unknown. Pada dirty worktree, jangan mengatribusikan perubahan lama atau concurrent milik pengguna kepada tugas saat ini. Jangan menyalin seluruh kode ke docs atau membuat folder kosong sebagai hiasan struktur.
+
+## Perencanaan sebelum implementasi
+
+> $superior-docs Susun PRD dan spesifikasi teknis untuk ekspor laporan cabang. Pisahkan lingkup yang disepakati dari keputusan akses yang masih terbuka. Petakan setiap kriteria ke rencana pengujian. Jangan implementasikan.
+
+Draf tetap terpisah dari riwayat implementasi. Setelah implementasi, hubungkan perilaku yang terverifikasi dengan file dan hasil pengujian aktual.

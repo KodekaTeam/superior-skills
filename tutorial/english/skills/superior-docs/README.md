@@ -44,3 +44,9 @@ Use it automatically after `superior-ui`, `superior-logic`, or another skill pro
 ## Result checks
 
 Documentation should be traceable to evidence, navigable from its index, and honest about unknowns. In a dirty worktree, do not attribute pre-existing or concurrent user changes to the current task. Do not copy entire implementations into docs or create empty directories merely to decorate the structure.
+
+## Planning before implementation
+
+> $superior-docs Draft a PRD and technical specification for branch exports. Separate agreed scope from open access decisions and map each criterion to a proposed check. Do not implement.
+
+Keep drafts out of the implementation timeline. After delivery, trace verified behavior to actual files and test outcomes.

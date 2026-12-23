@@ -188,7 +188,7 @@ Salinan standalone tidak diperbarui secara otomatis; ganti folder skill `superio
 
 Skills dipilih otomatis berdasarkan konteks tugas atau dapat dipanggil secara eksplisit, misalnya `$superior-ux`, `$superior-code-review`, `$superior-delivery`, atau `$superior-docs`. Entry point portable berada di [`plugin.json`](plugin.json), sedangkan definisi skill kanonis berada di [`skills/`](skills/).
 
-Pilih `$superior-security` untuk memetakan ancaman aplikasi dan `$superior-api-security` untuk memperkuat keamanan endpoint REST.
+Gunakan `$superior-docs` untuk menyusun PRD atau spesifikasi teknis. Pilih `$superior-security` untuk memetakan ancaman aplikasi dan `$superior-api-security` untuk memperkuat keamanan endpoint REST.
 
 ## FAQ
 

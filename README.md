@@ -187,7 +187,7 @@ Standalone copies do not update automatically; replace the installed `superior-*
 
 Skills are selected automatically from the task context or can be invoked explicitly, for example with `$superior-ux`, `$superior-code-review`, `$superior-delivery`, or `$superior-docs`. The portable entrypoint is [`plugin.json`](plugin.json), and canonical skill definitions live under [`skills/`](skills/).
 
-Choose `$superior-security` for application threat modeling and `$superior-api-security` for REST endpoint hardening.
+Use `$superior-docs` to draft a PRD or technical specification. Choose `$superior-security` for application threat modeling and `$superior-api-security` for REST endpoint hardening.
 
 ## FAQ
 

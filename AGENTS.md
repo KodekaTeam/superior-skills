@@ -52,7 +52,7 @@ The portable plugin discovers its skills under the canonical root `skills/` dire
 - Model application threats, security requirements, file processing, or sensitive data across trust boundaries: `superior-security`
 - Harden or review REST API security, rate limiting, authorization boundaries, abuse controls, or SSRF defenses: `superior-api-security`
 - Reduce over-engineering in a coding change: `superior-lean`
-- Create, reconstruct, or synchronize durable project documentation: `superior-docs`
+- Draft PRDs or technical specifications, trace acceptance criteria, or maintain durable project documentation: `superior-docs`
 
 Common combinations:
 
@@ -68,6 +68,7 @@ Common combinations:
 - Performance optimization: `superior-performance`; add the owning database, UI, or logic skill only when that contract also changes.
 - Delivery or release work: `superior-delivery`; add database or reliability only when migration, availability, or recovery contracts are substantial.
 - Reliability work: `superior-reliability`; add debugging for an unknown incident cause, performance for measurement, or delivery for rollout execution.
+- Planning: `superior-docs` owns the requested specification. Add `superior-security` for material cross-component risks. Keep proposals separate from verified delivery. Record a material outcome once across participating skills.
 - Security-sensitive API change: `superior-api-security` for threat-driven controls, plus `superior-logic` when business invariants, persistence, or idempotency also change.
 - Comment-only cleanup: `superior-comments` alone.
 

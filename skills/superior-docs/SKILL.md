@@ -1,6 +1,6 @@
 ---
 name: superior-docs
-description: Create, reconstruct, synchronize, or automatically record durable repository documentation and curated implementation memory from current code, configuration, tests, accepted user intent, existing docs, and Git history. Use for project context, architecture, decisions, implementation change records, timelines, build and distribution guides, maintenance handoffs, or cross-session continuity. After verified material implementation work, record the outcome by default unless the user explicitly opts out. Do not use for incidental comments, raw prompt archiving, or non-material edits.
+description: Create, reconstruct, synchronize, or automatically record durable repository documentation and curated implementation memory from current code, configuration, tests, accepted user intent, existing docs, and Git history. Use for product requirements (PRDs), technical specifications, acceptance criteria, requirement traceability, project context, architecture, decisions, implementation change records, timelines, build and distribution guides, maintenance handoffs, or cross-session continuity. After verified material implementation work, record the outcome by default unless the user explicitly opts out. Do not use for incidental comments, raw prompt archiving, or non-material edits.
 ---
 
 # Superior Docs
@@ -9,6 +9,7 @@ Build documentation that lets a future maintainer recover the project's current 
 
 ## Select the mode
 
+- **Plan:** use [product requirements](references/product-requirements.md) for discovery or a PRD and [technical specifications](references/technical-specifications.md) for implementation design. Deliver the requested scope in chat for advice or in the existing documentation system for a requested file. A proposal alone never triggers an implementation record.
 - **Bootstrap:** establish a useful `docs/` system where none exists.
 - **Record:** capture a verified implementation, fix, refactor, configuration change, or feature outcome in the implementation timeline.
 - **Memory:** curate accepted intent, criteria, decisions, and maintenance knowledge into the existing timeline, implementation guide, or decisions ledger.
@@ -30,6 +31,10 @@ Do not wait for a separate documentation request and do not ask for routine perm
 
 ## Establish evidence
 
+Bind the work to the active repository, revision and target service or product. In a multi-root workspace, resolve inherited rules separately from sibling-specific decisions. Recheck prior session claims locally before reuse. Import an external contract only with an identified source and applicable version. Never carry customer examples, private decisions or credentials between projects.
+
+Read [requirements traceability](references/requirements-traceability.md) when connecting criteria to delivery evidence, reconciling changed requirements or checking documentation completeness.
+
 Inspect the relevant code paths, configuration, tests, scripts, deployment files, existing documentation, and repository instructions. Use Git history when historical sequence or releases are in scope.
 
 Inspect repository status and the task's actual diff before attributing a change. In a dirty worktree, preserve unrelated user edits and do not describe pre-existing changes as outcomes of the current task.
@@ -39,6 +44,7 @@ Classify statements as:
 - **Current fact:** proven by the present repository or runtime evidence;
 - **Accepted decision:** recorded in an authoritative decision source or explicitly confirmed by the user;
 - **Historical fact:** supported by a commit, tag, release, migration, or dated artifact;
+- **Assumption or recommendation:** state the basis, consequence if wrong and what would resolve it.
 - **Planned work:** explicitly proposed but not yet implemented;
 - **Unknown:** unresolved and stated as such.
 
