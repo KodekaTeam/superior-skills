@@ -19,6 +19,8 @@ Before writing a test, identify:
 
 For a reported bug, reproduce the failure before changing the implementation when practical. Confirm that the test fails for the intended reason rather than because the fixture, environment, or assertion is broken.
 
+When accepted criteria exist, map each changed rule to an observable assertion and the boundary it exercises. Include a meaningful refusal or recovery case. Report criteria without evidence separately from failing tests and unapproved proposals.
+
 ## Choose the narrowest credible test
 
 Read [references/test-strategy-and-levels.md](references/test-strategy-and-levels.md) when selecting among unit, component, integration, contract, end-to-end, property-based, or migration tests, or when a change needs coverage at more than one layer.

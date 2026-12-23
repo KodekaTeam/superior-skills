@@ -25,6 +25,8 @@ Read [references/contract-evolution-and-workflows.md](references/contract-evolut
 
 Load `superior-architecture` when designing or assessing project structure, module ownership, dependency boundaries, or structural refactoring is a primary concern. Keep routine feature placement and domain contracts in this skill.
 
+For a new integration, follow the existing contract owner. Specify who may set each field, missing versus null values, error semantics and safe retry behavior. Check the least capable supported consumer and preserve compatibility through rollout.
+
 ## Place responsibility
 
 - Inspect the framework's discovery conventions and the repository's existing feature and module owners before choosing a location. For a new project or feature without an established owner, group code by real responsibility and create folders only when they improve navigation or enforce a useful boundary.
@@ -81,3 +83,5 @@ Load `superior-ux` when domain behavior must be shaped around a multi-step user 
 Use existing test conventions and run the narrowest relevant lint, type, test, and build checks. Report unverified conditions and compatibility risk explicitly.
 
 Report the final contract, affected producers and consumers, failure behavior, compatibility or rollout assumptions, and checks actually performed. Do not describe a workflow as atomic or exactly-once unless the implementation and underlying systems prove that guarantee.
+
+After verified material changes, use `superior-docs` when available to update one shared implementation record unless the user opts out or project rules prohibit it. Skip insignificant edits.

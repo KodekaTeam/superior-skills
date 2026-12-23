@@ -65,3 +65,5 @@ Use keyboard-only navigation through the changed journey. Inspect accessible nam
 Do not claim screen-reader compatibility without naming the browser, assistive technology, platform, and journey actually exercised. When that environment is unavailable, verify semantics and accessibility-tree output where possible, then report the untested combination explicitly.
 
 Use `superior-code-review` when accessibility is only one risk area in a broader change-set review, `superior-responsive` for space-driven re-composition, and `superior-ui` for visual or interaction implementation outside the accessibility contract.
+
+After verified material changes, use `superior-docs` when available to update one shared implementation record unless the user opts out or project rules prohibit it. Skip insignificant edits.

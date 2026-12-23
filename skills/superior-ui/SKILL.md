@@ -79,3 +79,5 @@ Challenge generic template habits when creating a new direction. In an explicit 
 Exercise changed interactions and relevant states. Check representative narrow and wide viewports, content extremes, keyboard flow, and the project's normal lint/type/build checks in proportion to the change. For recreation, compare rendered output against the reference at a comparable viewport when practical, iterate on material differences, and report unverified fidelity or necessary deviations. Report concrete results and any unverified risk.
 
 Load `superior-performance` when loading, rendering, responsiveness, bundle cost, or client memory is a primary measured concern. Keep ordinary motion and rendering discipline in this skill when no dedicated performance investigation is needed.
+
+After verified material changes, use `superior-docs` when available to update one shared implementation record unless the user opts out or project rules prohibit it. Skip insignificant edits.

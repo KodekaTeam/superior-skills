@@ -41,6 +41,8 @@ Also flag authoring residue presented as finished product copy: promises that co
 
 Do not report formatting, naming, personal style, or speculative redesign as defects unless they create a concrete maintenance or correctness risk not already enforced by tooling.
 
+Compare the active path with accepted criteria for this revision. Cite the criterion and observable mismatch. Keep draft goals and out-of-scope future work out of defect reports.
+
 ## Prove each finding
 
 Read [references/finding-quality-and-severity.md](references/finding-quality-and-severity.md) before reporting findings or assigning severity.

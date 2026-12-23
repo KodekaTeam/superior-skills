@@ -67,3 +67,5 @@ Test the changed surface at:
 Verify no accidental page overflow, clipping, overlap, inaccessible actions, or order changes. Report representative dimensions and anything not exercised.
 
 Distinguish layout-viewport, visual-viewport, container, and input constraints in the report when they produce different behavior. Do not claim mobile coverage from width-only emulation when keyboard, safe-area, orientation, or touch behavior owns the risk.
+
+After verified material changes, use `superior-docs` when available to update one shared implementation record unless the user opts out or project rules prohibit it. Skip insignificant edits.

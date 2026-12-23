@@ -13,6 +13,8 @@ Determine whether the user wants a design, read-only assessment, or implementati
 
 An architecture assessment alone does not authorize moving files, changing dependencies, or restructuring unrelated code. Ask for direction only when materially different architectures cannot be resolved from the request and project evidence.
 
+For a consequential boundary, compare extending the current owner with separation against actual change frequency, failure isolation, data ownership and deployment constraints. State the tradeoff and what evidence would justify revisiting it.
+
 ## Choose ownership and grouping
 
 Read [references/project-structure-and-boundaries.md](references/project-structure-and-boundaries.md) when establishing a project's structure, placing a feature across several responsibilities, or deciding whether a file or module needs to be split.

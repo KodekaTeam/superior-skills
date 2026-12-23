@@ -31,6 +31,8 @@ Read [references/objectives-and-risk-model.md](references/objectives-and-risk-mo
 - Reduce blast radius and remove single points of failure only where the objective justifies their cost.
 - Treat planned maintenance, dependency failure, data correctness, and delayed work according to the actual product contract.
 
+Prioritize recovery by business harm, dependencies and acceptable data loss. When restoring one operation before another, verify prerequisites and reconciliation. Flag unresolved recovery objectives instead of inventing targets.
+
 ## Design bounded resilience
 
 Read [references/resilience-and-graceful-degradation.md](references/resilience-and-graceful-degradation.md) for timeouts, retries, backoff, jitter, idempotency, circuit behavior, bulkheads, load shedding, queues, fallbacks, redundancy, and graceful degradation.
