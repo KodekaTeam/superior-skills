@@ -195,6 +195,10 @@ foreach ($relativePath in $marketplaces) {
     $path = Join-Path $root $relativePath
     try {
         $marketplace = Get-Content -Raw $path | ConvertFrom-Json
+        if ($relativePath -eq '.cursor-plugin/marketplace.json' -and
+            ($marketplace.metadata.version -ne $version -or $marketplace.plugins[0].version -ne $version)) {
+            Add-ValidationError "$relativePath metadata and plugin versions must match VERSION '$version'."
+        }
         if (-not $marketplace.plugins -or $marketplace.plugins[0].name -ne 'superior-skills') {
             Add-ValidationError "$relativePath does not expose superior-skills."
         }
@@ -241,17 +245,32 @@ foreach ($directory in $skillDirectories) {
         continue
     }
 
-    $content = Get-Content -Raw $skillPath
+    $content = Get-Content -Raw -Encoding UTF8 $skillPath
     $frontmatter = [regex]::Match($content, '(?ms)\A---\s*\r?\n(.*?)\r?\n---')
     if (-not $frontmatter.Success) {
         Add-ValidationError "skills/$($directory.Name)/SKILL.md has invalid YAML frontmatter boundaries."
         continue
     }
 
-    $name = [regex]::Match($frontmatter.Groups[1].Value, '(?m)^name:\s*([^\r\n]+)$').Groups[1].Value.Trim()
-    $description = [regex]::Match($frontmatter.Groups[1].Value, '(?m)^description:\s*([^\r\n]+)$').Groups[1].Value.Trim()
+    $name = [regex]::Match($frontmatter.Groups[1].Value, '(?m)^name:[ \t]*([^\r\n]+)\r?$').Groups[1].Value.Trim()
+    $description = [regex]::Match($frontmatter.Groups[1].Value, '(?m)^description:[ \t]*([^\r\n]+)\r?$').Groups[1].Value.Trim()
 
-    if ($name -ne $directory.Name) {
+    foreach ($mention in [regex]::Matches($content, '`(superior-[a-z0-9-]+)`')) {
+        $target = $mention.Groups[1].Value
+        if ($skillDirectories.Name -cnotcontains $target) {
+            Add-ValidationError "$($directory.Name) refers to unknown skill '$target'."
+        }
+    }
+    $references = Join-Path $directory.FullName 'references'
+    if (Test-Path -LiteralPath $references -PathType Container) {
+        foreach ($reference in Get-ChildItem -LiteralPath $references -File -Filter '*.md') {
+            if (-not $content.Contains("(references/$($reference.Name))")) {
+                Add-ValidationError "$($directory.Name) has no direct link to references/$($reference.Name)."
+            }
+        }
+    }
+
+    if ($name -cne $directory.Name) {
         Add-ValidationError "Skill folder '$($directory.Name)' declares name '$name'."
     }
     if ([string]::IsNullOrWhiteSpace($description)) {
@@ -308,7 +327,7 @@ foreach ($relativePath in $trackedFiles) {
 }
 
 if ($errors.Count -gt 0) {
-    $errors | ForEach-Object { Write-Error $_ }
+    $errors | ForEach-Object { Write-Error $_ -ErrorAction Continue }
     exit 1
 }
 
