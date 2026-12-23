@@ -19,6 +19,8 @@ Before editing, identify:
 
 Inspect the rendered surface when practical. If direction is missing, make the smallest reversible assumption that fits the product and disclose any choice that materially shapes the result.
 
+For an open-ended brief, use [brief interpretation](references/design-brief-interpretation.md) and [content and composition](references/content-and-composition.md) before selecting a style. For adaptation, inspiration or conflicting references, use [reference analysis](references/design-reference-analysis.md). A clear recreation goes directly to the fidelity guidance below.
+
 ## Choose a visual thesis
 
 State the direction in one useful sentence, such as “dense operational console with quiet chrome and high-signal status color.” The sentence must constrain actual decisions about hierarchy, density, type, color, shape, or motion. Avoid mood labels that could describe any product.

@@ -56,6 +56,8 @@ Read [references/interaction-and-assistive-technology.md](references/interaction
 - Provide comfortable touch targets and spacing.
 - Respect reduced-motion preferences and avoid motion that is required to understand the result.
 
+For sign-in, check password manager support, paste and accessible alternatives to cognitive challenges. Within one process, reuse or offer selection of previously entered information unless repetition is essential, required for security or the value is no longer valid. See [WCAG 2.2, input assistance](https://www.w3.org/TR/WCAG22/#redundant-entry).
+
 ## Verify behavior
 
 Use keyboard-only navigation through the changed journey. Inspect accessible names and states with available platform tools, test relevant zoom and narrow layouts, and check contrast at the rendered colors. Automated checks are useful coverage, not proof of usability; report both automated and manual evidence.

@@ -33,6 +33,8 @@ Use current, governing evidence only:
 
 Drafts and proposals describe future intent unless the repository marks them as accepted. Missing documentation is not itself a UI defect.
 
+For a supplied brief, distinguish mandatory traits from illustrative examples. Compare the same state and viewport where possible. Identify the specific mismatch and user consequence. Keep unavailable comparisons explicit and avoid treating a personal style preference as a defect.
+
 ## Prove each finding
 
 A finding survives only when it has:

@@ -21,6 +21,8 @@ Separate observed evidence from assumptions. Ask for direction when competing as
 
 Read [references/journeys-task-flows-and-information-architecture.md](references/journeys-task-flows-and-information-architecture.md) when work spans multiple steps, screens, roles, entry points, or navigation levels.
 
+For consequential choices or overloaded screens, use [decision making](references/cognitive-load-and-decision-making.md). For dependent fields, multi-step forms or resumed work, use [complex workflows](references/forms-and-complex-workflows.md).
+
 ## Shape the journey
 
 - Start from the user's goal, not the current screen arrangement or the organization's internal structure.

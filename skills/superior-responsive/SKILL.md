@@ -51,6 +51,8 @@ Read [references/viewport-input-and-safe-areas.md](references/viewport-input-and
 - Do not use `overflow: hidden` to conceal text, focus rings, menus, or broken layout.
 - Allow long tokens to wrap or truncate only when the complete value remains accessible.
 
+Follow the same primary task across widths. Preserve active filters, selected context, critical warnings and access to actions when columns collapse. Verify a resize during an unfinished task without losing input or focus.
+
 ## Verification matrix
 
 Test the changed surface at:

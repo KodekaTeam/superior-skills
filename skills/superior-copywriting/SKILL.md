@@ -82,6 +82,8 @@ These are signals, not forbidden strings. Keep a construction when it matches th
 - Keep punctuation natural to the writer. Do not enforce a universal ban on em dashes, parentheses, or fragments.
 - Prefer parallel structure when items are genuinely parallel; do not regularize everything into one cadence.
 
+Trace action names across navigation, forms, confirmations, errors and recovery. Reuse the established term for the same object and distinguish operations with different effects, such as saving a draft and publishing.
+
 ## Final pass
 
 Read the copy aloud. Check that every claim is supportable, each CTA predicts its action, repeated phrases are intentional, and the ending contributes information. Compare against the voice evidence, then remove only the patterns that weaken specificity or trust.
